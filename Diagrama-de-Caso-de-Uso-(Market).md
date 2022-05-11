@@ -1,0 +1,1 @@
+![Diagrama de casos uso -- Market](https://raw.githubusercontent.com/shawnkawabe/StockFEI/main/DiagramaCasoUsoMarket_StockFEI.jpg)
