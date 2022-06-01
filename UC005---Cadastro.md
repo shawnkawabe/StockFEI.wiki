@@ -19,7 +19,7 @@
 
 Ação do ator| Ações do sistema
 ---------------------------          | ---------------------------
-(1.)Usuário insere os dados no sistema. | ---------------------------
+(1)Usuário insere os dados no sistema. | ---------------------------
 ---------------------------   | (2) Sistema válida dados de usuário.
 ---------------------------   | (3) Sistema cadastra o usuário.
 
