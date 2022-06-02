@@ -1,4 +1,4 @@
-Casos de uso
+Casos de uso - Market
 
 - [Diagrama de casos de uso - Market](https://github.com/shawnkawabe/StockFEI/wiki/Diagrama-de-Caso-de-Uso-(Market))
 
@@ -11,3 +11,12 @@ Especificação dos casos de uso - Market
 - [UC005 - Cadastro](https://github.com/shawnkawabe/StockFEI/wiki/UC005)
 - [UC006 - Atualização de Custódia]()
 - [UC007 - Relatório geral de papéis]()
+
+Casos de uso - Deal Broker
+- [Diagrama de casos de uso - Deal Broker]
+
+Diagrama de Classes - Deal Broker
+- [Diagrama de Classes - Deal Broker]
+
+Diagrama de sequência - Deal Broker
+- [UC001 - Vizualiza Ações]
