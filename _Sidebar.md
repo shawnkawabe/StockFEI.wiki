@@ -15,8 +15,8 @@ Especificação dos casos de uso - Market
 Casos de uso - Deal Broker
 - [Diagrama de casos de uso - Deal Broker](https://github.com/shawnkawabe/StockFEI/wiki/Diagrama-de-Caso-de-Uso-(Deal-Broker))
 
-Diagrama de Classes - Deal Broker(https://github.com/shawnkawabe/StockFEI/wiki/UC001---Visualiza-A%C3%A7%C3%B5es)
+Diagrama de Classes - Deal Broker
 - [Diagrama de Classes - Deal Broker](https://github.com/shawnkawabe/StockFEI/wiki/Diagrama-de-Classes-(Deal-Broker))
 
 Diagrama de sequência - Deal Broker
-- [UC001 - Vizualiza Ações]
+- [UC001 - Vizualiza Ações](https://github.com/shawnkawabe/StockFEI/wiki/UC001---Visualiza-A%C3%A7%C3%B5es)
