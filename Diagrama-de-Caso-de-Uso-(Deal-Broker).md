@@ -1,0 +1,1 @@
+![](https://raw.githubusercontent.com/shawnkawabe/StockFEI/main/Diagrama%20de%20Casos%20de%20Uso%20DEAL.png)
