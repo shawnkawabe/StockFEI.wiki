@@ -13,7 +13,7 @@ Especificação dos casos de uso - Market
 - [UC007 - Relatório geral de papéis]()
 
 Casos de uso - Deal Broker
-- [Diagrama de casos de uso - Deal Broker]
+- [Diagrama de casos de uso - Deal Broker](https://github.com/shawnkawabe/StockFEI/wiki/Diagrama-de-Caso-de-Uso-(Deal-Broker))
 
 Diagrama de Classes - Deal Broker
 - [Diagrama de Classes - Deal Broker]
