@@ -10,3 +10,4 @@ Especificação dos casos de uso - Market
 - [UC004 - Relatório de posições]()
 - [UC005 - Cadastro](https://github.com/shawnkawabe/StockFEI/wiki/UC005)
 - [UC006 - Atualização de Custódia]()
+- [UC007 - Relatório geral de papéis]()
