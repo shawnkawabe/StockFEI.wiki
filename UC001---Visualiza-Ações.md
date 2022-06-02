@@ -1,0 +1,1 @@
+![](https://raw.githubusercontent.com/shawnkawabe/StockFEI/main/Sequence%20Diagram%20Vizualiza%20A%C3%A7%C3%B5es%20DEAL.png)
