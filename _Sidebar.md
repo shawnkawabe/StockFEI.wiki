@@ -2,7 +2,7 @@ Casos de uso
 
 - [Diagrama de casos de uso - Market](https://github.com/shawnkawabe/StockFEI/wiki/Diagrama-de-Caso-de-Uso-(Market))
 
-Especificação dos casos de uso
+Especificação dos casos de uso - Market
 
 - [UC001 - Deposito](https://github.com/shawnkawabe/StockFEI/wiki/UC001)
 - [UC002 - Cancelar Ordem](https://github.com/shawnkawabe/StockFEI/wiki/UC002)
