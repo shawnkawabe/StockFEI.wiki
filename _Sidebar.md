@@ -6,7 +6,7 @@ Especificação dos casos de uso - Market
 
 - [UC001 - Deposito](https://github.com/shawnkawabe/StockFEI/wiki/UC001)
 - [UC002 - Cancelar Ordem](https://github.com/shawnkawabe/StockFEI/wiki/UC002)
-- [UC003 - Criação de ordem]()
+- [UC003 - Criação de ordem](https://github.com/shawnkawabe/StockFEI/wiki/UC003)
 - [UC004 - Relatório de posições]()
 - [UC005 - Cadastro](https://github.com/shawnkawabe/StockFEI/wiki/UC005)
 - [UC006 - Atualização de Custódia]()
