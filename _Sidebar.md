@@ -10,7 +10,7 @@ Especificação dos casos de uso - Market
 - [UC004 - Relatório de posições]()
 - [UC005 - Cadastro](https://github.com/shawnkawabe/StockFEI/wiki/UC005)
 - [UC006 - Atualização de Custódia](https://github.com/shawnkawabe/StockFEI/wiki/UC006)
-- [UC007 - Relatório geral de papéis]()
+- [UC007 - Relatório geral de papéis](https://github.com/shawnkawabe/StockFEI/wiki/UC007)
 
 Casos de uso - Deal Broker
 - [Diagrama de casos de uso - Deal Broker](https://github.com/shawnkawabe/StockFEI/wiki/Diagrama-de-Caso-de-Uso-(Deal-Broker))
