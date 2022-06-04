@@ -1,0 +1,1 @@
+![Diagrama de Classes](https://raw.githubusercontent.com/shawnkawabe/StockFEI/main/ClassDiagramMarket.drawio.png)
