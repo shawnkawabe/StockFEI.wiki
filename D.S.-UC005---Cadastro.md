@@ -1,0 +1,1 @@
+![D.S. UC005 - Cadastro](https://raw.githubusercontent.com/shawnkawabe/StockFEI/main/SequenceDiagramStockFeiRegister.drawio.png)
