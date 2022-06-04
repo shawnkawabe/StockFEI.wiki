@@ -15,6 +15,9 @@ Especificação dos casos de uso - Market
 Diagrama de Classes - Market
 - [Market Classes](https://github.com/shawnkawabe/StockFEI/wiki/UC001)
 
+Diagrama de Sequências - Market
+- [D.S. UC005 - Cadastro](https://github.com/shawnkawabe/StockFEI/wiki/D.S.-UC005---Cadastro)
+
 Casos de uso - Deal Broker
 - [Diagrama de casos de uso - Deal Broker](https://github.com/shawnkawabe/StockFEI/wiki/Diagrama-de-Caso-de-Uso-(Deal-Broker))
 
