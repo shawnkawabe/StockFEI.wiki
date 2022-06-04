@@ -19,4 +19,8 @@ Diagrama de Classes - Deal Broker
 - [Diagrama de Classes - Deal Broker](https://github.com/shawnkawabe/StockFEI/wiki/Diagrama-de-Classes-(Deal-Broker))
 
 Diagrama de sequência - Deal Broker
-- [UC001 - Vizualiza Ações](https://github.com/shawnkawabe/StockFEI/wiki/UC001---Visualiza-A%C3%A7%C3%B5es)
+- [UC001 e UC003 - Vizualiza Ações e Consulta Pregão](https://github.com/shawnkawabe/StockFEI/wiki/UC001---Visualiza-A%C3%A7%C3%B5es)
+- [UC002 - Valida Usuário ](https://github.com/shawnkawabe/StockFEI/blob/main/Sequence%20Validate.png)
+- [UC004 - Envia Confirmação de OV ](https://github.com/shawnkawabe/StockFEI/blob/main/Sequence%20Diagram%20OV.png)
+- [UC005 - Envia Confirmação de OC ](https://github.com/shawnkawabe/StockFEI/blob/main/Sequence%20Diagram%20OC.png)
+- [UC006 - Gera Relatórios ](https://github.com/shawnkawabe/StockFEI/blob/main/Sequence%20Diagram%20report.png)
